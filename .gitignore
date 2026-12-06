@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+getyatra-backend/node_modules/
+getyatra-frontend/node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+getyatra-backend/.env
+getyatra-frontend/.env
+
+# Build & cache artifacts
+dist/
+build/
+.vite/
+*.log
+
+# Local uploads & OS files
+getyatra-backend/uploads/*
+!getyatra-backend/uploads/.gitkeep
+.DS_Store
+Thumbs.db
